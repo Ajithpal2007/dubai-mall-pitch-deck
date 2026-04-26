@@ -1,40 +1,44 @@
 # Dubai Mall - Interactive Sales Deck
 
-A cinematic, video-first interactive sales presentation built to pitch leasing, sponsorships, and event placements at The Dubai Mall. This project was created as an interactive sales deck combining the feel of luxury brand marketing, immersive destination storytelling, and Digideck-style interactivity.
+Live Deployment: [https://dubai-mall-pitch-deck.vercel.app](https://dubai-mall-pitch-deck.vercel.app)
+
+A cinematic, video-first interactive sales presentation built to pitch leasing, sponsorships, and event placements at The Dubai Mall. Designed to replace static PDFs, this tool combines the high-end feel of luxury brand marketing with the seamless interactivity of modern web applications.
 
 ## Tech Stack
-- **Framework:** Next.js (App Router)
+- **Framework:** Next.js 15 (App Router)
 - **Language:** TypeScript
-- **Styling:** Tailwind CSS
-- **Animations:** GSAP (ScrollTrigger) & Motion (Framer Motion)
-- **Deployment:** Vercel (or equivalent)
-
-## Features & Architecture
-- **Interactive Navigation:** Non-linear storytelling via floating Navbar, with smooth scroll anchors to different deck sections.
-- **Video-First:** Uses optimized autoplaying background videos to communicate scale and energy.
-- **Performant:** Utilizes modern Next.js optimizations to lazy load assets and keep the UI responsive.
-- **Responsive:** Crafted to shine on desktop and tablet environments.
-
-## AI Integration
-- **Concept Visualisation:** Used Midjourney for concept visuals and texture inspiration to define the luxury moodboard.
-- **Video Enhancement:** Used Runway for enhancing stock assets and extrapolating cinematic motions for the background clips.
-- **Code Assistance:** GitHub Copilot / LLM tools used for scaffolding animation logic and structure.
+- **Styling:** Tailwind CSS v4
+- **Animations:** GSAP (ScrollTrigger) & Framer Motion
+- **Deployment:** Vercel
 
 ## Setup Instructions
 
-1. Install dependencies:
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Ajithpal2007/dubai-mall-pitch-deck.git
+   cd dubai-mall-pitch-deck
+   ```
+
+2. **Install dependencies:**
    ```bash
    npm install
    ```
 
-2. Run the development server:
+3. **Run the development server:**
    ```bash
    npm run dev
    ```
 
-3. Open `http://localhost:3000` in your browser.
+4. **View locally:** Open `http://localhost:3000` in your browser.
 
-## Expanding the Codebase
-The application is structured to easily create sub-modules:
-- Copy `components/Retail.tsx` to craft specific `Leasing.tsx` sections.
-- The `lib/data.ts` can be dynamically pulled from an external CMS like Sanity to keep the deck updated for different clients.
+## Design Decisions
+
+- **Luxury UI & Aesthetics:** Moved away from generic corporate layouts to a dark-mode, glassmorphic aesthetic heavily inspired by high-end fashion and tech brands (Apple, Hermès). Custom typography, subtle gold gradients (`--color-gold`), and custom scrollbars were implemented to make the tool feel like a premium digital experience rather than a slide deck.
+- **Non-Linear Navigation:** Built a full-screen, motion-animated overlay menu instead of a standard fixed header. This allows salespeople and clients to seamlessly jump to the sections they care about most, fulfilling the requirement for a truly non-linear journey.
+- **Video-First Storytelling:** Implemented a continuous, slow cinematic zoom on the Hero video to immediately convey scale and energy. Videos are used as ambient storytelling backgrounds throughout the sections, mixed with dark gradient overlays to ensure text legibility.
+- **Expandable Architecture (Phase 2):** Engineered the `/events` route as a fully functional sub-module. The architecture uses a shared `lib/data.ts` and global `layout.tsx` to prove the codebase can infinitely scale to include Leasing Paths, Venue-Specific modules, and Sponsorship tiers without rewriting the core layout.
+
+## AI Tools Used
+- **Cursor IDE / LLM Agents:** Used heavily for rapid architectural scaffolding, refactoring standard CSS to Tailwind v4, and generating the complex GSAP ScrollTrigger animation logic.
+- **Copywriting:** Utilized AI to refine the sales copy, ensuring a confident, high-energy tone throughout the deck.
+- **Visuals:** AI tools were utilized to generate and curate high-quality placeholder images and video assets that match the luxury aesthetic of the Dubai Mall.
